@@ -1,0 +1,19 @@
+{
+  "name": "VinoCellar 160 Klimaatkast",
+  "short_name": "VinoCellar",
+  "description": "Slimme 160-flessen wijnklimaatkast met Google Drive Cloud Sync",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#121316",
+  "theme_color": "#1e2026",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
